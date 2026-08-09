@@ -109,5 +109,5 @@ function AwardCeremony(score) {
 // --- Initialize and Start the Program ---
 let initialScore = { red: 0, blue: 0, green: 0, yellow: 0 };
 
-// Start the callback chain
+
 OpeningCeremony(initialScore, Race100M);
